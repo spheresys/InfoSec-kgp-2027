@@ -1,0 +1,23 @@
+{% assign event = include.event %}
+{% case event.type %}
+{% when "lecture" %}
+<div class="what">Lecture</div>
+<div class="when">{{ event.date | date: "%a %-d %b" }}<br><span>{{ event.time }}</span></div>
+<div class="desc"><strong>{{ event.title | replace: "; ", "<br>" }}</strong>{% include lecture_links.html lecture=event %}</div>
+<div class="material">{{ event.content }}</div>
+{% when "due" %}
+<div class="what">Due</div>
+<div class="when">{{ event.date | date: "%a %-d %b" }}<br><span>{{ event.date | date: "%-I:%M %P" }}</span></div>
+<div class="desc"><strong>{{ event.description }}</strong></div>
+<div class="material">{{ event.content }}</div>
+{% when "exam" %}
+<div class="what">Exam</div>
+<div class="when">{{ event.when }}</div>
+<div class="desc"><strong>{{ event.description }}</strong></div>
+<div class="material">{{ event.content }}</div>
+{% else %}
+<div class="what">{{ event.name }}</div>
+<div class="when">{{ event.date | date: "%a %-d %b" }}</div>
+<div class="desc">{{ event.description }}</div>
+<div class="material">{{ event.content }}</div>
+{% endcase %}

@@ -1,0 +1,39 @@
+course_name: "CS60112: Information and System Security"
+course_description: "Somewhere right now, a login page is trusting something it should not. This course is about noticing before anyone else does."
+course_semester: "Spring 2027"
+
+schoolname: "CSE, IIT Kharagpur"
+schoolurl: "https://cse.iitkgp.ac.in"
+
+address: |
+  Kharagpur
+  West Bengal
+  India
+
+timezone: Asia/Kolkata
+markdown: kramdown
+permalink: blog/:year/:month/:title
+future: true
+
+include: ['_images', '_css']
+exclude: ['README.md', 'LICENSE']
+
+collections:
+  events:
+    output: false
+  lectures:
+    output: false
+  announcements:
+    output: false
+
+defaults:
+  - scope:
+      path: ""
+      type: "lectures"
+    values:
+      hide_from_announcments: true
+  - scope:
+      path: ""
+      type: "events"
+    values:
+      hide_from_announcments: true

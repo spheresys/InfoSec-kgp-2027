@@ -1,0 +1,15 @@
+@mixin face($family, $file, $weight) {
+  @font-face {
+    font-family: $family;
+    font-style: normal;
+    font-weight: $weight;
+    font-display: swap;
+    src: url("../static_files/fonts/#{$file}.woff2") format("woff2");
+  }
+}
+
+@include face("Chakra Petch", "chakra-petch-latin-500-normal", 500);
+@include face("Chakra Petch", "chakra-petch-latin-600-normal", 600);
+@include face("Chakra Petch", "chakra-petch-latin-700-normal", 700);
+@include face("Hind", "hind-latin-400-normal", 400);
+@include face("Hind", "hind-latin-600-normal", 600);

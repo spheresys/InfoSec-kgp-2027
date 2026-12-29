@@ -1,0 +1,87 @@
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html { color-scheme: dark; -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: $night;
+  color: $text-c;
+  font: 400 17px/1.62 $text;
+}
+
+h1, h2, h3, p, ul, ol, dl, dd, blockquote, table, figure { margin: 0; padding: 0; }
+
+h1, h2, h3 { color: #fff; }
+
+h1, h2 {
+  font-family: $display;
+  text-wrap: balance;
+}
+
+h1 { font-weight: 700; font-size: 38px; line-height: 1.16; }
+h2 { font-weight: 600; font-size: 25px; line-height: 1.28; }
+h3 { font-weight: 600; font-size: 19px; line-height: 1.4; }
+
+a {
+  color: $violet;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .18em;
+
+  &:hover { color: $pink; }
+}
+
+:focus-visible {
+  outline: 3px solid $cyan;
+  outline-offset: 3px;
+}
+
+strong { font-weight: 600; }
+
+img { max-width: 100%; height: auto; }
+
+.icon {
+  width: 1.15em;
+  height: 1.15em;
+  flex: none;
+  vertical-align: -.2em;
+}
+
+.wrapper {
+  width: 100%;
+  max-width: 1048px;
+  margin: 0 auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+.skip {
+  position: absolute;
+  left: -9999px;
+
+  &:focus {
+    left: 16px;
+    top: 12px;
+    z-index: 5;
+    padding: 8px 14px;
+    background: $panel;
+  }
+}
+
+.btn {
+  display: inline-block;
+  padding: 11px 24px 10px 18px;
+  background: $button;
+  color: #fff;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+  -webkit-clip-path: polygon(0 0, calc(100% - 13px) 0, 100% 13px, 100% 100%, 0 100%);
+  clip-path: polygon(0 0, calc(100% - 13px) 0, 100% 13px, 100% 100%, 0 100%);
+
+  &:hover { background: $pink; color: $night; }
+  &:focus-visible { outline-color: #fff; outline-offset: -5px; }
+
+  .icon { margin-left: 6px; }
+}

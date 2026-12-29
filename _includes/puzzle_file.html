@@ -1,0 +1,7 @@
+{% if include.file and include.file != "" %}
+{% if include.file contains "://" %}<p><a class="btn" href="{{ include.file }}" target="_blank" rel="noopener">{{ include.label }} {% include icon.html name="external-link" %}</a></p>
+{% else %}<p><a class="btn" href="{{ include.file | relative_url }}" download>{{ include.label }} {% include icon.html name="download" %}</a></p>
+{% endif %}
+{% else %}
+<p class="soon">The file goes up here shortly</p>
+{% endif %}

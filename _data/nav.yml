@@ -1,0 +1,24 @@
+items:
+- url: /
+  name: Home
+  icon: home
+
+- url: /about/
+  name: Course details
+  icon: info-circle
+
+- url: /curriculum/
+  name: Curriculum
+  icon: list-details
+
+- url: /schedule/
+  name: Schedule
+  icon: calendar
+
+- url: /readings/
+  name: Readings
+  icon: book
+
+- url: /puzzles/
+  name: Puzzles
+  icon: puzzle

@@ -1,0 +1,21 @@
+{% assign everything = site.events | concat: site.lectures %}
+{% assign shown = "" | split: "" %}
+{% for e in everything %}{% unless e.hide_from_announcments %}{% assign shown = shown | push: e %}{% endunless %}{% endfor %}
+{% assign shown = shown | concat: site.announcements | sort: "date" | reverse %}
+{% if shown.size > 0 %}
+<section class="updates">
+<h2>Updates</h2>
+<ul>
+{% for n in shown limit: 7 %}
+<li>
+<time datetime="{{ n.date | date: "%Y-%m-%d" }}">{{ n.date | date: "%-d %B" }}</time>
+<div>
+{% if n.type == "lecture" %}New lecture is up: {{ n.title }}. {% include lecture_links.html lecture=n %}
+{% elsif n.type %}{{ n.description }}
+{% else %}{{ n.content }}{% endif %}
+</div>
+</li>
+{% endfor %}
+</ul>
+</section>
+{% endif %}

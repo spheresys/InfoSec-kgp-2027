@@ -1,0 +1,13 @@
+instructors:
+  - name: Mainack Mondal
+    profile_pic: /_images/pp/MM.png
+    webpage: https://cse.iitkgp.ac.in/~mainack/
+
+teaching_assistants:
+  - name: Rajdeep Ghosh
+    profile_pic: https://rajdeep-g.github.io/images/profile.jpg
+    webpage: https://rajdeep-g.github.io/
+
+  - name: hamBan
+    profile_pic: https://github.com/hamBan.png
+    webpage: https://github.com/hamBan

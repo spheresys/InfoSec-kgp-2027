@@ -1,0 +1,8 @@
+<div class="slip">
+<p><strong>Google form</strong> (can only be submitted once)</p>
+{% if page.form and page.form != "" %}
+<p><a class="btn" href="{{ page.form }}" target="_blank" rel="noopener">Submit your flags {% include icon.html name="external-link" %}</a></p>
+{% else %}
+<p class="soon">The form link goes up here shortly</p>
+{% endif %}
+</div>

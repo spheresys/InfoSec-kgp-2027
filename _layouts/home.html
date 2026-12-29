@@ -1,0 +1,37 @@
+---
+layout: default
+---
+<div class="page home">
+
+<div class="hero">
+<h1><span>First we break it.</span> <span>Then we fix it.</span></h1>
+<p>{{ site.course_description }}</p>
+<img src="{{ "/_images/night.svg" | relative_url }}" alt="">
+</div>
+
+{% include announcements.html %}
+
+<h2>Course description</h2>
+{{ content }}
+
+{% if site.data.previous_offering.offerings.size > 0 %}
+<h2>Previous offerings</h2>
+<ul class="offerings">
+{% for offer in site.data.previous_offering.offerings %}
+<li><a href="{{ offer.url }}">{{ offer.title }}</a></li>
+{% endfor %}
+</ul>
+{% endif %}
+
+<div class="staff">
+<section>
+<h2>Instructor</h2>
+{% include people.html list=site.data.people.instructors %}
+</section>
+<section>
+<h2>Teaching assistants</h2>
+{% include people.html list=site.data.people.teaching_assistants %}
+</section>
+</div>
+
+</div>

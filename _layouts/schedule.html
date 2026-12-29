@@ -1,0 +1,27 @@
+---
+layout: default
+---
+<div class="page schedule">
+<h1>{{ page.title }}</h1>
+
+{{ content }}
+
+{% assign rows = site.events | concat: site.lectures | sort: "date" %}
+{% assign month = "" %}
+
+<ul class="ledger">
+<li class="ledger-head" aria-hidden="true">
+<div>Event</div><div>Date</div><div>Description</div><div>Course material</div>
+</li>
+{% for event in rows %}
+{% assign this_month = event.date | date: "%B %Y" %}
+{% if this_month != month %}
+<li class="ledger-month"><h2>{{ this_month }}</h2></li>
+{% assign month = this_month %}
+{% endif %}
+<li class="ledger-row row-{{ event.type }}" data-type="{{ event.type }}" data-date="{{ event.date | date: "%Y-%m-%dT%H:%M:%S%:z" }}">
+{% include schedule_row.html event=event %}
+</li>
+{% endfor %}
+</ul>
+</div>

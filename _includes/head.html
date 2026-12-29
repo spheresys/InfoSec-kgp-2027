@@ -1,0 +1,12 @@
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} - {{ site.course_name }}, {{ site.course_semester }}{% else %}{{ site.course_name }}, {{ site.course_semester }} - {{ site.schoolname }}{% endif %}</title>
+<meta name="description" content="{% if page.description %}{{ page.description }}{% else %}{{ site.course_name }}, {{ site.course_semester }}, {{ site.schoolname }}.{% endif %}">
+<link rel="icon" type="image/svg+xml" href="{{ "/_images/favicon.svg" | relative_url }}">
+<link rel="preload" as="font" type="font/woff2" href="{{ "/static_files/fonts/hind-latin-400-normal.woff2" | relative_url }}" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="{{ "/static_files/fonts/chakra-petch-latin-700-normal.woff2" | relative_url }}" crossorigin>
+<link rel="stylesheet" href="{{ "/_css/main.css" | relative_url }}">
+<script>document.documentElement.className = 'js';</script>
+<script defer src="{{ "/static_files/site.js" | relative_url }}"></script>
+</head>

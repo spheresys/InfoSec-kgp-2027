@@ -1,0 +1,62 @@
+.page > .ledger { margin-top: 30px; }
+
+.ledger-head,
+.ledger-row {
+  display: grid;
+  grid-template-columns: 96px 108px minmax(0, 1fr) minmax(0, 1.25fr);
+  column-gap: 22px;
+}
+
+.ledger-head { font-weight: 600; padding-bottom: 2px; }
+
+.ledger-month h2 {
+  margin: 30px 0 0;
+  padding-bottom: 7px;
+  border-bottom: 2px solid $button;
+}
+
+.ledger-row {
+  padding: 13px 0 12px;
+  border-bottom: 1px solid $rule;
+  font-size: 16px;
+  line-height: 1.5;
+
+  .what { font-weight: 600; }
+  .when span { color: $quiet; }
+  .lecture-links { display: block; }
+
+  .material p { color: $quiet; margin: 0; }
+  .material ul { margin: 0; }
+  .material ul + p { margin-top: 7px; }
+  .material p:only-child { color: inherit; }
+}
+
+.row-due, .row-exam, .ledger-row.is-next {
+  margin: 0 -14px;
+  padding-left: 14px;
+  padding-right: 14px;
+}
+
+.row-due { background: #3a1540; .what { color: $pink; } }
+.row-exam { background: #2d1766; .what { color: $cyan; } }
+.row-raw_event .what { font-weight: 400; }
+
+.ledger-row.is-next {
+  box-shadow: inset 0 0 0 2px $violet;
+  .what { color: $violet; }
+}
+
+@media (max-width: $narrow) {
+  .ledger-head { display: none; }
+
+  .ledger-row {
+    grid-template-columns: auto 1fr;
+    column-gap: 14px;
+    row-gap: 4px;
+
+    .when br { display: none; }
+    .when span { margin-left: 6px; }
+    .desc, .material { grid-column: 1 / -1; }
+    .material:empty { display: none; }
+  }
+}

@@ -1,0 +1,44 @@
+.puzzle {
+  display: grid;
+  grid-template-columns: 148px minmax(0, 1fr);
+  column-gap: 34px;
+  margin-top: 38px;
+  padding-top: 34px;
+  border-top: 2px solid $button;
+
+  h2 { margin: 0 0 10px; font-size: 28px; }
+  p { max-width: 62ch; }
+  p + p { margin-top: 13px; }
+
+  blockquote {
+    margin: 20px 0 24px;
+    &:last-child { margin-bottom: 0; }
+
+    p {
+      max-width: 40em;
+      font: 500 20px/1.62 $display;
+      color: #fff;
+    }
+  }
+}
+
+.seal { display: block; width: 148px; height: 148px; }
+
+.soon {
+  display: inline-block;
+  padding: 8px 16px 7px;
+  border: 1.5px dashed $violet;
+  color: $violet;
+  font-weight: 600;
+}
+
+@media (max-width: $narrow) {
+  .puzzle {
+    grid-template-columns: 1fr;
+    row-gap: 14px;
+
+    blockquote p { font-size: 18.5px; }
+  }
+
+  .seal { width: 84px; height: 84px; }
+}
