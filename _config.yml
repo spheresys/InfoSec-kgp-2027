@@ -15,7 +15,7 @@ markdown: kramdown
 permalink: blog/:year/:month/:title
 future: true
 
-include: ['_images', '_css']
+include: ['_images', '_css','_puzzle_assets']
 exclude: ['README.md', 'LICENSE']
 
 collections:

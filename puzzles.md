@@ -5,7 +5,7 @@ permalink: /puzzles/
 
 form: "https://forms.gle/XDayB2M3mVMYdnCN6"
 files:
-  one: ""
+  one: /_puzzle_assets/ears.wav   # keep your existing two and three
   two: "https://deep-thought-infosec.pages.dev"
   three: ""
 ---
@@ -30,8 +30,14 @@ An envelope came under our office door this morning. No name, no note. Only what
 > He always signs in with the name of his society, and presses Enter.<br>
 > What did he leave on the screen after that?
 
+
 {% include puzzle_file.html file=page.files.one label="Download what the bugs heard" %}
 
+<!-- <a href="{{ '/_puzzle_assets/ears.wav' | relative_url }}" download="ears.wav"
+   style="display:inline-block; padding:12px 24px; border:2px solid #b99cf5; border-radius:8px; background:#b99cf5; color:#190435; font-weight:600; text-decoration:none;">
+  ⬇ Download what the bugs heard
+</a> -->
+<!-- <a href="{{ '/_puzzle_assets/ears.wav' | relative_url }}" download>Download what the bugs heard</a> -->
 </div>
 </section>
 
@@ -65,7 +71,7 @@ Somebody left a projector running in an empty lecture hall. This note was taped 
 > Some who wander are merely lost.<br>
 > Heed only those who refuse, step for step.
 
-{% include puzzle_file.html file=page.files.three label="See what it was showing" %}
+<img src="{{ '/_puzzle_assets/signal.gif' | relative_url }}" alt="A projector screen" style="max-width:100%;">
 
 </div>
 </section>

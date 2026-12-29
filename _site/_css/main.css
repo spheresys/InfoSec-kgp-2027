@@ -1,0 +1,650 @@
+@font-face {
+  font-family: "Chakra Petch";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../static_files/fonts/chakra-petch-latin-500-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Chakra Petch";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../static_files/fonts/chakra-petch-latin-600-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Chakra Petch";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../static_files/fonts/chakra-petch-latin-700-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Hind";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../static_files/fonts/hind-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Hind";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../static_files/fonts/hind-latin-600-normal.woff2") format("woff2");
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: dark;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: #160a33;
+  color: #ebe5fc;
+  font: 400 17px/1.62 "Hind", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+h1, h2, h3, p, ul, ol, dl, dd, blockquote, table, figure {
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3 {
+  color: #fff;
+}
+
+h1, h2 {
+  font-family: "Chakra Petch", "Trebuchet MS", sans-serif;
+  text-wrap: balance;
+}
+
+h1 {
+  font-weight: 700;
+  font-size: 38px;
+  line-height: 1.16;
+}
+
+h2 {
+  font-weight: 600;
+  font-size: 25px;
+  line-height: 1.28;
+}
+
+h3 {
+  font-weight: 600;
+  font-size: 19px;
+  line-height: 1.4;
+}
+
+a {
+  color: #c9a6ff;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+a:hover {
+  color: #ff6ac6;
+}
+
+:focus-visible {
+  outline: 3px solid #6fe6ff;
+  outline-offset: 3px;
+}
+
+strong {
+  font-weight: 600;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.icon {
+  width: 1.15em;
+  height: 1.15em;
+  flex: none;
+  vertical-align: -0.2em;
+}
+
+.wrapper {
+  width: 100%;
+  max-width: 1048px;
+  margin: 0 auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+.skip {
+  position: absolute;
+  left: -9999px;
+}
+.skip:focus {
+  left: 16px;
+  top: 12px;
+  z-index: 5;
+  padding: 8px 14px;
+  background: #221048;
+}
+
+.btn {
+  display: inline-block;
+  padding: 11px 24px 10px 18px;
+  background: #7d2ff2;
+  color: #fff;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+  -webkit-clip-path: polygon(0 0, calc(100% - 13px) 0, 100% 13px, 100% 100%, 0 100%);
+  clip-path: polygon(0 0, calc(100% - 13px) 0, 100% 13px, 100% 100%, 0 100%);
+}
+.btn:hover {
+  background: #ff6ac6;
+  color: #160a33;
+}
+.btn:focus-visible {
+  outline-color: #fff;
+  outline-offset: -5px;
+}
+.btn .icon {
+  margin-left: 6px;
+}
+
+.site-header {
+  position: relative;
+  background: #221048;
+  border-bottom: 2px solid #7d2ff2;
+}
+.site-header .wrapper {
+  position: relative;
+  padding-top: 26px;
+}
+.site-header a {
+  color: inherit;
+  text-decoration: none;
+}
+.site-header a:hover {
+  text-decoration: underline;
+}
+
+.school {
+  color: #b9abdf;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.site-title {
+  margin: 2px 0 1px;
+  font: 700 27px/1.2 "Chakra Petch", "Trebuchet MS", sans-serif;
+  color: #fff;
+}
+
+.semester {
+  color: #ff6ac6;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.site-nav {
+  margin-top: 16px;
+}
+.site-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 26px;
+  list-style: none;
+}
+.site-nav li a {
+  display: block;
+  padding: 9px 0 8px;
+  border-bottom: 4px solid transparent;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+.site-nav li a:hover {
+  text-decoration: none;
+  border-bottom-color: #432a7c;
+}
+.site-nav li a[aria-current] {
+  border-bottom-color: #ff6ac6;
+}
+.site-nav .icon {
+  color: #c9a6ff;
+  margin-right: 3px;
+}
+
+.nav-toggle {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  .site-header .wrapper {
+    padding-top: 18px;
+  }
+  .site-title {
+    font-size: 23px;
+  }
+  .nav-toggle {
+    margin-bottom: 14px;
+    padding: 8px 14px;
+    border: 1.5px solid #c9a6ff;
+    background: #160a33;
+    color: #fff;
+    font: 600 16px/1.4 "Hind", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  .js .nav-toggle {
+    display: inline-block;
+  }
+  .js .site-nav ul {
+    display: none;
+  }
+  .js .site-nav ul.open {
+    display: block;
+    margin: 0 -24px;
+    padding: 4px 24px 12px;
+    background: #160a33;
+  }
+  .site-nav li a {
+    padding: 11px 0 10px;
+  }
+}
+main {
+  padding-top: 38px;
+  padding-bottom: 64px;
+}
+
+.page > h1 {
+  margin-bottom: 26px;
+}
+.page h2 {
+  margin: 42px 0 12px;
+}
+.page h3 {
+  margin: 26px 0 6px;
+}
+.page h2 + h3 {
+  margin-top: 16px;
+}
+.page > p, .page > ul:not(.ledger), .page > ol {
+  max-width: 74ch;
+}
+.page p + p, .page ul + p, .page ol + p {
+  margin-top: 13px;
+}
+.page p + ul, .page p + ol {
+  margin-top: 9px;
+}
+.page ul {
+  list-style: none;
+}
+.page > ul:not(.ledger) > li,
+.page > ul:not(.ledger) ul > li {
+  position: relative;
+  margin-top: 5px;
+  padding-left: 24px;
+}
+.page > ul:not(.ledger) > li::before,
+.page > ul:not(.ledger) ul > li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.8em;
+  width: 13px;
+  border-top: 1.5px solid #ff6ac6;
+}
+
+.updates h2 {
+  margin-top: 0;
+}
+.updates ul {
+  border-top: 2px solid #7d2ff2;
+}
+.updates li {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  column-gap: 16px;
+  padding: 11px 0 10px;
+  border-bottom: 1px solid #432a7c;
+}
+.updates time {
+  color: #b9abdf;
+}
+
+.hero {
+  margin-bottom: 40px;
+}
+.hero h1 {
+  font-size: 54px;
+  line-height: 1.08;
+  text-shadow: -2px 0 #ff6ac6, 2px 0 #6fe6ff;
+}
+.hero h1 span {
+  display: inline-block;
+}
+.hero p {
+  max-width: 56ch;
+  margin: 16px 0 24px;
+  font-size: 19px;
+}
+.hero img {
+  display: block;
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  object-position: 60% bottom;
+}
+
+.slip {
+  margin: 32px 0;
+  padding: 22px 28px;
+  background: #221048;
+  border-left: 5px solid #ff6ac6;
+}
+.slip p + p {
+  margin-top: 11px;
+}
+
+.offerings {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 28px;
+}
+
+.page > .offerings:not(.ledger) > li {
+  margin-top: 0;
+  padding-left: 0;
+}
+.page > .offerings:not(.ledger) > li::before {
+  content: none;
+}
+
+.staff {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  column-gap: 40px;
+}
+
+.people {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px 34px;
+  margin-top: 6px;
+}
+.people li {
+  width: 116px;
+  text-align: center;
+  line-height: 1.35;
+}
+.people img {
+  display: block;
+  width: 88px;
+  height: 88px;
+  margin: 0 auto 9px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+  background: #221048;
+}
+
+table {
+  width: 100%;
+  margin-top: 16px;
+  border-collapse: collapse;
+  border-top: 2px solid #7d2ff2;
+}
+
+th, td {
+  padding: 10px 18px 9px 0;
+  border-bottom: 1px solid #432a7c;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  font-weight: 600;
+}
+
+tr > :last-child {
+  padding-right: 0;
+}
+
+.readings table {
+  table-layout: fixed;
+}
+.readings table th:first-child {
+  width: 28%;
+}
+
+.site-footer {
+  border-top: 1px solid #432a7c;
+  background: #221048;
+}
+.site-footer .wrapper {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  padding-top: 24px;
+  padding-bottom: 28px;
+  font-size: 16px;
+}
+
+@media (max-width: 760px) {
+  body {
+    font-size: 16.5px;
+  }
+  h1 {
+    font-size: 31px;
+  }
+  h2 {
+    font-size: 23px;
+  }
+  main {
+    padding-top: 28px;
+  }
+  .updates li {
+    grid-template-columns: 1fr;
+    row-gap: 1px;
+  }
+  .staff {
+    grid-template-columns: 1fr;
+  }
+  .hero h1 {
+    font-size: 36px;
+  }
+  .hero p {
+    font-size: 17.5px;
+  }
+  .hero img {
+    height: 190px;
+  }
+  .slip {
+    padding: 20px;
+  }
+  .stack thead {
+    display: none;
+  }
+  .stack tr {
+    display: block;
+    padding: 12px 0;
+    border-bottom: 1px solid #432a7c;
+  }
+  .stack td {
+    display: block;
+    padding: 2px 0;
+    border: 0;
+  }
+  .stack td:first-child {
+    font-weight: 600;
+  }
+}
+.page > .ledger {
+  margin-top: 30px;
+}
+
+.ledger-head,
+.ledger-row {
+  display: grid;
+  grid-template-columns: 96px 108px minmax(0, 1fr) minmax(0, 1.25fr);
+  column-gap: 22px;
+}
+
+.ledger-head {
+  font-weight: 600;
+  padding-bottom: 2px;
+}
+
+.ledger-month h2 {
+  margin: 30px 0 0;
+  padding-bottom: 7px;
+  border-bottom: 2px solid #7d2ff2;
+}
+
+.ledger-row {
+  padding: 13px 0 12px;
+  border-bottom: 1px solid #432a7c;
+  font-size: 16px;
+  line-height: 1.5;
+}
+.ledger-row .what {
+  font-weight: 600;
+}
+.ledger-row .when span {
+  color: #b9abdf;
+}
+.ledger-row .lecture-links {
+  display: block;
+}
+.ledger-row .material p {
+  color: #b9abdf;
+  margin: 0;
+}
+.ledger-row .material ul {
+  margin: 0;
+}
+.ledger-row .material ul + p {
+  margin-top: 7px;
+}
+.ledger-row .material p:only-child {
+  color: inherit;
+}
+
+.row-due, .row-exam, .ledger-row.is-next {
+  margin: 0 -14px;
+  padding-left: 14px;
+  padding-right: 14px;
+}
+
+.row-due {
+  background: #3a1540;
+}
+.row-due .what {
+  color: #ff6ac6;
+}
+
+.row-exam {
+  background: #2d1766;
+}
+.row-exam .what {
+  color: #6fe6ff;
+}
+
+.row-raw_event .what {
+  font-weight: 400;
+}
+
+.ledger-row.is-next {
+  box-shadow: inset 0 0 0 2px #c9a6ff;
+}
+.ledger-row.is-next .what {
+  color: #c9a6ff;
+}
+
+@media (max-width: 760px) {
+  .ledger-head {
+    display: none;
+  }
+  .ledger-row {
+    grid-template-columns: auto 1fr;
+    column-gap: 14px;
+    row-gap: 4px;
+  }
+  .ledger-row .when br {
+    display: none;
+  }
+  .ledger-row .when span {
+    margin-left: 6px;
+  }
+  .ledger-row .desc, .ledger-row .material {
+    grid-column: 1/-1;
+  }
+  .ledger-row .material:empty {
+    display: none;
+  }
+}
+.puzzle {
+  display: grid;
+  grid-template-columns: 148px minmax(0, 1fr);
+  column-gap: 34px;
+  margin-top: 38px;
+  padding-top: 34px;
+  border-top: 2px solid #7d2ff2;
+}
+.puzzle h2 {
+  margin: 0 0 10px;
+  font-size: 28px;
+}
+.puzzle p {
+  max-width: 62ch;
+}
+.puzzle p + p {
+  margin-top: 13px;
+}
+.puzzle blockquote {
+  margin: 20px 0 24px;
+}
+.puzzle blockquote:last-child {
+  margin-bottom: 0;
+}
+.puzzle blockquote p {
+  max-width: 40em;
+  font: 500 20px/1.62 "Chakra Petch", "Trebuchet MS", sans-serif;
+  color: #fff;
+}
+
+.seal {
+  display: block;
+  width: 148px;
+  height: 148px;
+}
+
+.soon {
+  display: inline-block;
+  padding: 8px 16px 7px;
+  border: 1.5px dashed #c9a6ff;
+  color: #c9a6ff;
+  font-weight: 600;
+}
+
+@media (max-width: 760px) {
+  .puzzle {
+    grid-template-columns: 1fr;
+    row-gap: 14px;
+  }
+  .puzzle blockquote p {
+    font-size: 18.5px;
+  }
+  .seal {
+    width: 84px;
+    height: 84px;
+  }
+}
+
+/*# sourceMappingURL=main.css.map */

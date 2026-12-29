@@ -2,6 +2,7 @@ instructors:
   - name: Mainack Mondal
     profile_pic: /_images/pp/MM.png
     webpage: https://cse.iitkgp.ac.in/~mainack/
+    email: mainack@cse.iitkgp.ac.in
 
 teaching_assistants:
   - name: Rajdeep Ghosh
@@ -11,6 +12,6 @@ teaching_assistants:
 
   - name: Soham Banerjee
     profile_pic: https://github.com/hamBan.png
-    webpage: https://github.com/hamBan
+    webpage: https://hamban.github.io/
     email: bsoham203@gmail.com
 
