@@ -3,6 +3,8 @@
 <li>
 <img src="{{ p.profile_pic | relative_url }}" alt="" width="88" height="88" onerror="this.onerror=null;this.src='{{ "/_images/guest.svg" | relative_url }}'">
 {% if p.webpage %}<a href="{{ p.webpage }}">{{ p.name }}</a>{% else %}<span>{{ p.name }}</span>{% endif %}
+
+{% if p.email %}<a class="email" href="mailto:{{ p.email }}">{{ p.email }}</a>{% endif %}
 </li>
 {% endfor %}
 </ul>
